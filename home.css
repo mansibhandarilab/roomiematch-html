@@ -114,7 +114,7 @@ button:hover,
 /* Features Section */
 .features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 cards per row by default */
+  grid-template-columns: repeat(3, 1fr);
   gap: 25px;
   padding: 60px 20px;
   justify-content: center;
@@ -144,13 +144,13 @@ h3 {
 /* Responsive Feature Cards */
 @media (max-width: 1024px) {
   .features {
-    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on medium screens */
+    grid-template-columns: repeat(2, 1fr); 
   }
 }
 
 @media (max-width: 600px) {
   .features {
-    grid-template-columns: 1fr; /* 1 card per row on small screens */
+    grid-template-columns: 1fr; 
   }
 }
 
